@@ -1,0 +1,22 @@
+[
+	{ "id": 1, "title": "The Name of the Wind", "author": "Patrick Rothfuss", "genres": ["fantasy"] },
+	{ "id": 2, "title": "Mistborn", "author": "Brandon Sanderson", "genres": ["fantasy"] },
+	{ "id": 3, "title": "Dune", "author": "Frank Herbert", "genres": ["science fiction"] },
+	{ "id": 4, "title": "Neuromancer", "author": "William Gibson", "genres": ["science fiction", "cyberpunk"] },
+	{ "id": 5, "title": "1984", "author": "George Orwell", "genres": ["dystopian", "science fiction"] },
+	{ "id": 6, "title": "Pride and Prejudice", "author": "Jane Austen", "genres": ["romance", "classic"] },
+	{ "id": 7, "title": "The Hobbit", "author": "J.R.R. Tolkien", "genres": ["fantasy"] },
+	{ "id": 8, "title": "The Martian", "author": "Andy Weir", "genres": ["science fiction"] },
+	{ "id": 9, "title": "Gone Girl", "author": "Gillian Flynn", "genres": ["thriller"] },
+	{ "id": 10, "title": "Educated", "author": "Tara Westover", "genres": ["memoir", "nonfiction"] },
+	{ "id": 11, "title": "The Girl with the Dragon Tattoo", "author": "Stieg Larsson", "genres": ["thriller", "mystery"] },
+	{ "id": 12, "title": "The Kite Runner", "author": "Khaled Hosseini", "genres": ["drama", "historical"] },
+	{ "id": 13, "title": "The Catcher in the Rye", "author": "J.D. Salinger", "genres": ["classic"] },
+	{ "id": 14, "title": "Sapiens", "author": "Yuval Noah Harari", "genres": ["nonfiction", "history"] },
+	{ "id": 15, "title": "Project Hail Mary", "author": "Andy Weir", "genres": ["science fiction"] },
+	{ "id": 16, "title": "It Ends with Us", "author": "Colleen Hoover", "genres": ["romance", "drama"] },
+	{ "id": 17, "title": "The Da Vinci Code", "author": "Dan Brown", "genres": ["thriller", "mystery"] },
+	{ "id": 18, "title": "The Alchemist", "author": "Paulo Coelho", "genres": ["philosophical", "adventure"] },
+	{ "id": 19, "title": "The Road", "author": "Cormac McCarthy", "genres": ["dystopian", "drama"] },
+	{ "id": 20, "title": "Becoming", "author": "Michelle Obama", "genres": ["memoir", "nonfiction"] }
+]
